@@ -137,12 +137,12 @@
       "variants": []
     },
     "162006CRYXXX272": {
-      "available": false,
+      "available": true,
       "category": "Scents",
       "first_seen_at": "2026-07-11T09:28:31Z",
       "id": "162006CRYXXX272",
       "image": "https://www.chromehearts.com/dw/image/v2/bfbv_prd/on/demandware.static/-/Sites-ch-master-catalog/default/dw2d88c1ce/img_products/hi-res/162006CRYXXX272_1.png?sw=600&sh=750",
-      "last_changed_at": "2026-11-14T20:32:52Z",
+      "last_changed_at": "2026-11-25T22:41:43Z",
       "name": "+33+ Eau de Parfum",
       "present": true,
       "price": "500",
@@ -284,12 +284,12 @@
       "variants": []
     },
     "174132CRYXXX015": {
-      "available": false,
+      "available": true,
       "category": "Baccarat",
       "first_seen_at": "2026-07-11T09:28:31Z",
       "id": "174132CRYXXX015",
       "image": "https://www.chromehearts.com/dw/image/v2/bfbv_prd/on/demandware.static/-/Sites-ch-master-catalog/default/dw8e83cdfc/img_products/hi-res/503174132CRYXXX015_0695.png?sw=600&sh=750",
-      "last_changed_at": "2026-11-20T21:20:04Z",
+      "last_changed_at": "2026-11-25T22:41:43Z",
       "name": "TUMBLER",
       "present": true,
       "price": "2625",
@@ -431,12 +431,12 @@
       "variants": []
     },
     "177733CRYXXX042": {
-      "available": false,
+      "available": true,
       "category": "Baccarat",
       "first_seen_at": "2026-07-11T09:28:31Z",
       "id": "177733CRYXXX042",
       "image": "https://www.chromehearts.com/dw/image/v2/bfbv_prd/on/demandware.static/-/Sites-ch-master-catalog/default/dwf379530c/img_products/hi-res/503177733CRYXXX042_0649.png?sw=600&sh=750",
-      "last_changed_at": "2026-11-09T20:57:08Z",
+      "last_changed_at": "2026-11-25T22:41:43Z",
       "name": "WINE",
       "present": true,
       "price": "2200",
